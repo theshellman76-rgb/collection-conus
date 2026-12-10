@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T08:00:31.727Z",
+  "checkedAt": "2026-12-10T23:38:02.495Z",
   "matches": [
     {
       "source": "eBay",
@@ -36,18 +36,6 @@
       "qualiteVue": null,
       "species": "cedonulli",
       "limit": 150
-    },
-    {
-      "source": "eBay",
-      "id": "ebay-v1|840203550576|0",
-      "title": "Muschel Shell CONUS EXCELSUS Vanuatu 81,9 mm",
-      "price": 25,
-      "currency": "EUR",
-      "url": "https://www.ebay.de/itm/840203550576?_skw=Conus+excelsus&hash=itemc3a008bf70:g:Y-UAAeSwI1FrGD48",
-      "tailleVue": 81.9,
-      "qualiteVue": null,
-      "species": "excelsus",
-      "limit": 250
     },
     {
       "source": "eBay",
