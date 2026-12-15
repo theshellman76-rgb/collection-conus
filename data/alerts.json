@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T02:56:01.582Z",
+  "checkedAt": "2026-12-15T14:31:17.588Z",
   "matches": [
     {
       "source": "eBay",
@@ -8,6 +8,18 @@
       "price": 35,
       "currency": "EUR",
       "url": "https://www.ebay.fr/itm/205288613328?_skw=Conus+cedonulli&hash=item2fcc27a5d0:g:eb8AAOSwyoJnriLT",
+      "tailleVue": 38.9,
+      "qualiteVue": null,
+      "species": "cedonulli",
+      "limit": 150
+    },
+    {
+      "source": "eBay",
+      "id": "ebay-v1|167316945996|0",
+      "title": "Conus (Stephanoconus) cedonulli dominicanus Caraïbes 38,9 mm - N°57",
+      "price": 30,
+      "currency": "EUR",
+      "url": "https://www.ebay.fr/itm/167316945996?_skw=Conus+cedonulli&hash=item26f4ddfc4c:g:vUUAAOSwxt1nsHHF",
       "tailleVue": 38.9,
       "qualiteVue": null,
       "species": "cedonulli",
@@ -27,18 +39,6 @@
     },
     {
       "source": "eBay",
-      "id": "ebay-v1|167316945996|0",
-      "title": "Conus (Stephanoconus) cedonulli dominicanus Caraïbes 38,9 mm - N°57",
-      "price": 30,
-      "currency": "EUR",
-      "url": "https://www.ebay.fr/itm/167316945996?_skw=Conus+cedonulli&hash=item26f4ddfc4c:g:vUUAAOSwxt1nsHHF",
-      "tailleVue": 38.9,
-      "qualiteVue": null,
-      "species": "cedonulli",
-      "limit": 150
-    },
-    {
-      "source": "eBay",
       "id": "ebay-v1|264587166563|0",
       "title": "Cypraea cervus",
       "price": 26.7,
@@ -51,21 +51,9 @@
     },
     {
       "source": "eBay",
-      "id": "ebay-v1|188035870487|0",
-      "title": "Muschelschale CONUS CERVUS Philippinen 114,7 mm # XXXL SIZE",
-      "price": 95,
-      "currency": "EUR",
-      "url": "https://www.ebay.de/itm/188035870487?_skw=Conus+cervus&hash=item2bc7cfaf17:g:6twAAeSwqmdph3D5",
-      "tailleVue": 114.7,
-      "qualiteVue": null,
-      "species": "cervus",
-      "limit": 250
-    },
-    {
-      "source": "eBay",
       "id": "ebay-v1|900022622372|0",
       "title": "Shell shell CONUS MASCARENENSIS mm 60.9 RARE Reunion (cm1401)",
-      "price": 120.19,
+      "price": 120.42,
       "currency": "GBP",
       "url": "https://www.ebay.co.uk/itm/900022622372?_skw=Conus+mascarenensis&hash=itemd18d8758a4:g:TZ0AAeSwI5tq1N1-",
       "tailleVue": null,
