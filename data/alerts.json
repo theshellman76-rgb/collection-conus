@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T00:42:22.655Z",
+  "checkedAt": "2026-12-17T13:52:02.057Z",
   "matches": [
     {
       "source": "eBay",
@@ -51,9 +51,21 @@
     },
     {
       "source": "eBay",
+      "id": "ebay-v1|188035870487|0",
+      "title": "Muschelschale CONUS CERVUS Philippinen 114,7 mm # XXXL SIZE",
+      "price": 95,
+      "currency": "EUR",
+      "url": "https://www.ebay.de/itm/188035870487?_skw=Conus+cervus&hash=item2bc7cfaf17:g:6twAAeSwqmdph3D5",
+      "tailleVue": 114.7,
+      "qualiteVue": null,
+      "species": "cervus",
+      "limit": 250
+    },
+    {
+      "source": "eBay",
       "id": "ebay-v1|900022622372|0",
       "title": "Shell shell CONUS MASCARENENSIS mm 60.9 RARE Reunion (cm1401)",
-      "price": 120.67,
+      "price": 120.4,
       "currency": "GBP",
       "url": "https://www.ebay.co.uk/itm/900022622372?_skw=Conus+mascarenensis&hash=itemd18d8758a4:g:TZ0AAeSwI5tq1N1-",
       "tailleVue": null,
