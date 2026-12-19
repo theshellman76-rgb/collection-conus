@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T12:50:55.804Z",
+  "checkedAt": "2026-12-19T21:49:05.929Z",
   "matches": [
     {
       "source": "eBay",
@@ -45,18 +45,6 @@
       "currency": "EUR",
       "url": "https://www.ebay.fr/itm/264587166563?_skw=Conus+cervus&hash=item3d9a9fc363:g:uPEAAOSwsgFdL0r1",
       "tailleVue": null,
-      "qualiteVue": null,
-      "species": "cervus",
-      "limit": 250
-    },
-    {
-      "source": "eBay",
-      "id": "ebay-v1|188035870487|0",
-      "title": "Conchiglia Shell CONUS CERVUS Filippine 114,7 mm # GIANT SIZE",
-      "price": 95,
-      "currency": "EUR",
-      "url": "https://www.ebay.de/itm/188035870487?_skw=Conus+cervus&hash=item2bc7cfaf17:g:6twAAeSwqmdph3D5",
-      "tailleVue": 114.7,
       "qualiteVue": null,
       "species": "cervus",
       "limit": 250
